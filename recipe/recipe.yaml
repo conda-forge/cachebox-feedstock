@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "6.2.11"
+  version: "6.2.12"
 
 package:
   name: cachebox
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cachebox/cachebox-${{ version }}.tar.gz
-  sha256: 1117259f379e173d5cb21817630427d78190e8a5f2363bfe11859ab7a30c6eb6
+  sha256: 562acfdca605eeb90186e403e82aad1c92c8639159531b2d159e7e7c439dacf3
 
 build:
   number: 0
